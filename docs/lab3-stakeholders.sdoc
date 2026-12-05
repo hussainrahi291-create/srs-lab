@@ -1,0 +1,28 @@
+[DOCUMENT]
+TITLE: Lab 3 - UniRide Stakeholder Register
+
+[SECTION]
+TITLE: 1. Stakeholder Register
+TEXT:
+STK-01 | Student commuters | Concern: I want a confirmed seat and to know if my bus is late. | Interest: High | Influence: High | Strategy: Manage closely
+STK-02 | Staff commuters | Concern: I want dependable daily travel without waiting at the stop. | Interest: High | Influence: Medium | Strategy: Keep informed
+STK-03 | Transport in-charge | Concern: I want correct seat allotment and demand data for every route. | Interest: High | Influence: High | Strategy: Manage closely
+STK-04 | Bus drivers | Concern: I want a clear passenger list and trip timings. | Interest: High | Influence: Medium | Strategy: Keep informed
+STK-05 | Accounts officer | Concern: I want correct fee records and fewer fee disputes. | Interest: High | Influence: High | Strategy: Manage closely
+STK-06 | Parents | Concern: I want to know if my child has boarded and reached safely. | Interest: High | Influence: Medium | Strategy: Keep informed
+STK-07 | Gate security | Concern: I want a correct passenger list per bus to check entry. | Interest: Medium | Influence: Medium | Strategy: Keep informed
+STK-08 | IT department | Concern: I want the system to be secure and easy to maintain. | Interest: Medium | Influence: High | Strategy: Manage closely
+STK-09 | Vice chancellor office (Sponsor) | Concern: I want the project to finish on time and within budget. | Interest: Low | Influence: High | Strategy: Keep satisfied
+STK-10 | Students with mobility needs | Concern: I want an accessible seat near the door. | Interest: High | Influence: Low | Strategy: Keep informed
+STK-11 | City traffic police (NOT in pack) | Concern: We want buses to follow approved routes and timings. | Interest: Low | Influence: Medium | Strategy: Monitor
+STK-12 | Bus workshop / mechanic (NOT in pack) | Concern: We want trip reports so buses come for service on time. | Interest: Low | Influence: Low | Strategy: Monitor
+[/SECTION]
+
+[SECTION]
+TITLE: 2. Power and Interest Grid
+TEXT:
+Manage closely (High Power, High Interest): STK-01, STK-03, STK-05, STK-08 - They use the system daily and can stop or change decisions, so involve them in every decision.
+Keep satisfied (High Power, Low Interest): STK-09 - Sponsor can fund or stop the project but does not follow daily work, so report at milestones only.
+Keep informed (Low Power, High Interest): STK-02, STK-04, STK-06, STK-07, STK-10 - They care a lot daily but cannot change project decisions, so update and consult them regularly.
+Monitor (Low Power, Low Interest): STK-11, STK-12 - They are affected only occasionally, so check occasionally.
+[/SECTION]
